@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+`salt-agent-sdk` is required at `^0.47.0`. No source change was needed.
+
 ## 0.1.1
 
 **First registry release.** Install with `openclaw plugins install saltapp-openclaw` (npm) or
